@@ -1,0 +1,7 @@
+The game must consist of at least 2 scenes (for example main menu and a game scene)
+The game should use 3D assets instead of basic shapes
+The game should make use of VR/AR as an immersive environment - the game scenes should be built in 3D space and allow users to look around and possibly navigate the environment.
+The game should be submitted as a link to code repository alongside a built Android .apk included in the Releases section. Remember to commit with a proper .gitignore file!
+Requirements (VR)
+The game must contain world space UI elements
+The game must use controller-based input/interaction

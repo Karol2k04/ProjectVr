@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 820a394085aa4bb49bfeaf1581a81d7f, type: 3}
+  m_Name: WeaponDatabase
+  m_EditorClassIdentifier: Assembly-CSharp::Shooter.WeaponDatabase
+  weapons:
+  - displayName: Pistol
+    prefab: {fileID: 4414827391358883168, guid: 1b6dbfe2441a62746bda1ea4675def97, type: 3}
+  - displayName: SMG
+    prefab: {fileID: 8164490310052219344, guid: 67043d56f915dec499bf4147d5b5ff1d, type: 3}
+  - displayName: Assault Rifle
+    prefab: {fileID: 7823393250309080771, guid: 259533c53e437bd448c2137f283e8ccf, type: 3}
+  - displayName: Shotgun
+    prefab: {fileID: 3030476467717536908, guid: 88e6f4095b0458849b5f07cbfcfd13e1, type: 3}
+  - displayName: Sniper Rifle
+    prefab: {fileID: 6325449874887567393, guid: f3cd03d6cedf2484d967344a72ef22ab, type: 3}
